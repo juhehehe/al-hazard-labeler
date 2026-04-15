@@ -1,0 +1,47 @@
+cold:
+  - Kältewelle
+  - Kälteeinbruch
+  - Kältestress
+  - "extreme Kälte"
+  - "extremer Kälte"
+  - "extremen Kälte"
+  - Frost
+  - "strenger Winter"
+  - Wintereinbruch
+  - Wintereinbrüch
+  - Kälteperiode
+  - Kälterekord
+  - "arktische Kälte"
+  - "arktischer Kälte"
+  - "arktischen Kälte"
+  - Kältewarnung
+  - Eisregen
+  - Eiseskälte
+  - Schneechaos
+
+heat:
+  - Hitze
+  - "extreme Temperaturen"
+  - "extremen Temperaturen"
+  - Temperaturrekord
+  - Tropennacht
+  - Tropennächt
+  - überhitzung
+  - Rekordhitze
+  - Hitzetag
+
+storm:
+  - Sturm
+  - Stürm
+  - Unwetter
+  - Orkan
+  - Blizzard
+  - Derecho
+  - Hagel
+  - Zyklon
+  - Gewitter
+  - Tornado
+  - Mikroburst
+  - Hurrican
+  - Hurrikan
+  - Taifun

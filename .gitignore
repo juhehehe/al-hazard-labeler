@@ -1,0 +1,23 @@
+# Real datasets (copyrighted, user-specific)
+data/datasets/*.csv
+
+# User-specific labeling progress
+.labeling_progress.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
